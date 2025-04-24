@@ -50,7 +50,7 @@ Open with live server
 
 ## Authors
 
-- [@dawood04](https://www.github.com/dawood04)
+- [@dawoodshah04](https://www.github.com/dawoodshah04)
 
 ## License
 
